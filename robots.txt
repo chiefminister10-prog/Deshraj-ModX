@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
-Sitemap: https://softwaresupport.vercel.app/sitemap.xml
+Sitemap: https://deshraj-modx.vercel.app/sitemap.xml
