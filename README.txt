@@ -1,7 +1,7 @@
 Software Support public source extraction
 =========================================
 
-Source URL: https://softwaresupport.vercel.app/
+Source URL: https://deshraj-modx.vercel.app/
 Extracted: 2026-12-13
 
 Included public files:
