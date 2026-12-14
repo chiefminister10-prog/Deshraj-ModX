@@ -1,4 +1,4 @@
-/* Software Support service worker - no advertising code.
+/* Deshraj ModX service worker - no advertising code.
    Handles only our own "new tools" notifications. */
 
 const OWN_VAPID_KEY = 'BPJP3rGEE3elUkYGBQeqqEE0iU8QMLbspfkKqLL8mdPsj33zSti9VlBRqj4EztSRPLACaOlpBajLE7CepvdaCDE';
